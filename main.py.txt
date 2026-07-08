@@ -1,0 +1,13 @@
+while True:
+    nome = input('Digite um nome: (ou "sair" para encerrar).')
+
+    if nome.lower() == 'sair':
+        break
+
+    with open('nomes.txt', 'a') as arquivo:
+        arquivo.write(nome + '\n')
+
+print('\nNomes cadastrados:')
+
+with open('nomes.txt', 'r') as arquivo:
+    print(arquivo.read())
